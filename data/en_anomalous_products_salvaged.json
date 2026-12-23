@@ -1,0 +1,288 @@
+{
+  "http_500_products": [
+    {
+      "href": "/Radial-OTR-Tires/TUE302",
+      "status_code": 500,
+      "cards": [
+        {
+          "href": "/Radial-OTR-Tires/TUE302",
+          "name": "TUE302+",
+          "is_new": true,
+          "list_image_src": "/uploads/images/20230727/8e64a242458c5d5bfa6a9565b21bb1a9.png",
+          "features": [
+            "Wide pattern design is equipped with super tear resistance and wear resistance capacity.",
+            "High self-cleaning capacity.",
+            "Tire tread provides good flexibility，cut resistance and chip resistance capacity.",
+            "Reinforced sidewall design increase stability and anti-puncture capability.",
+            "Optimized-tuned to enhance stability, life time and smooth running."
+          ],
+          "found_on_page": "/product?page=8",
+          "cn_match": "/quanganggongchengluntai/175"
+        }
+      ]
+    },
+    {
+      "href": "/Radial-OTR-Tires/TUE666",
+      "status_code": 500,
+      "cards": [
+        {
+          "href": "/Radial-OTR-Tires/TUE666",
+          "name": "TUE666+",
+          "is_new": false,
+          "list_image_src": "/uploads/images/20240218/b28839b50e80c60739c9215743c91c34.png",
+          "features": [
+            "Self-cleaning pattern design is equipped with excellent grip and strong traction.",
+            "Tire tread provides good flexibility，and minimizes tire temperature.",
+            "The heat resistance，chip resistance and the service life of tires are vastly increased."
+          ],
+          "found_on_page": "/product?page=19",
+          "cn_match": ""
+        }
+      ]
+    }
+  ],
+  "collided_slug_products": [
+    {
+      "href": "/Bias-OTR-Tires/SOOPER-SCOOPER-1-L-5S",
+      "count": 2,
+      "cards": [
+        {
+          "href": "/Bias-OTR-Tires/SOOPER-SCOOPER-1-L-5S",
+          "name": "SOOPER SCOOPER-1+ L-5S",
+          "is_new": true,
+          "list_image_src": "/uploads/images/20260828/0f9d8dae5f6cd4c475cfc01fb55545ed.png",
+          "features": [
+            "Compared with the previous-generation L-5S underground tire, the overall tread thickness has been increased.",
+            "Enhanced tear and cut resistance helps resist sharp rock edges in demanding underground conditions.",
+            "More even ground contact pressure distribution helps reduce the risk of irregular tread wear and further extends tire service life.",
+            "Increased overall rigidity provides reliable performance under heavy-load and rough underground operating conditions."
+          ],
+          "found_on_page": "/product",
+          "cn_match": ""
+        },
+        {
+          "href": "/Bias-OTR-Tires/SOOPER-SCOOPER-1-L-5S",
+          "name": "SOOPER SCOOPER-1 L-5S",
+          "is_new": false,
+          "list_image_src": "/uploads/images/20240819/caf02364ea4ee85690f5de7c9ff8b1fb.png",
+          "features": [
+            "Specially designed tire with extra deep tread for underground mining loaders.",
+            "Compared with L-4S underground mining tire, the tread is much deeper and more superior in resistance to cut, wear and puncture and offer a longer tire life.",
+            "More suited for short haul and low speed operations."
+          ],
+          "found_on_page": "/product?page=8",
+          "cn_match": ""
+        }
+      ]
+    },
+    {
+      "href": "/Port-Tires/HARBOUR4A",
+      "count": 2,
+      "cards": [
+        {
+          "href": "/Port-Tires/HARBOUR4A",
+          "name": "HARBOUR4A",
+          "is_new": true,
+          "list_image_src": "/uploads/images/20240809/e49d5d2c0b305d1963463b4202c3aadf.png",
+          "features": [
+            "Special products for port machinery equipment vehicles, mainly used for front lifting and stacking machine.",
+            "It provides superior wear resistance and high sidewall strength.",
+            "Suitable for low-speed use, for instance, construction sites and other road conditions, not easy to drum or leak."
+          ],
+          "found_on_page": "/product?page=4",
+          "cn_match": "/gangkouluntai/167"
+        },
+        {
+          "href": "/Port-Tires/HARBOUR4A",
+          "name": "HARBOUR4A+",
+          "is_new": true,
+          "list_image_src": "/uploads/images/20250711/a48e9f2aec705e12deef68c9fbb9f666.png",
+          "features": [
+            "Special products for port machinery equipment vehicles, mainly used for front lifting and stacking machine.",
+            "It provides superior wear resistance and high sidewall strength.",
+            "Suitable for low-speed use, for instance, construction sites and other road conditions, not easy to drum or leak."
+          ],
+          "found_on_page": "/product?page=7",
+          "cn_match": ""
+        }
+      ]
+    },
+    {
+      "href": "/Radial-OTR-Tires/TUE333",
+      "count": 2,
+      "cards": [
+        {
+          "href": "/Radial-OTR-Tires/TUE333",
+          "name": "TUE333",
+          "is_new": false,
+          "list_image_src": "/uploads/images/20230727/cb40e7fc1bafb4265c5efa634b8cb560.png",
+          "features": [
+            "Aggressive lug design with large blocks at tread centre provides excellent traction and braking on rough road.",
+            "Different compounds to optimize performance in all applications.",
+            "Additional protective sidewalls are shaped to minimize damage from cutting.",
+            "Optimised Retreading Ability because of the robust casing."
+          ],
+          "found_on_page": "/product?page=18",
+          "cn_match": "/quanganggongchengluntai/14"
+        },
+        {
+          "href": "/Radial-OTR-Tires/TUE333",
+          "name": "TUE333+",
+          "is_new": false,
+          "list_image_src": "/uploads/images/20240218/ec87aed48c6ca80eb5f5a398fbb98305.png",
+          "features": [
+            "Aggressive lug design with large blocks at tread centre provides excellenttraction and braking on rough road.",
+            "Different compounds to optimize performance in all applications.",
+            "Additional protective sidewalls are shaped to minimize damage from cutting.",
+            "Optimised Retreading Ability because of the robust casing.",
+            "Self-cleaning tread design, the tire has the best traction and grip.",
+            "The pattern block has good puncture resistance, heat generation and good abrasion performance.",
+            "It is suitable for coal mines and metal mines with poor short-distance transportation and comprehensive road surfaces."
+          ],
+          "found_on_page": "/product?page=18",
+          "cn_match": ""
+        }
+      ]
+    },
+    {
+      "href": "/Radial-OTR-Tires/TUE402PRO",
+      "count": 2,
+      "cards": [
+        {
+          "href": "/Radial-OTR-Tires/TUE402PRO",
+          "name": "TUE402PRO",
+          "is_new": true,
+          "list_image_src": "/uploads/images/20260106/ba68ae1fc2eed5e9b4dd2a06661ae81c.png",
+          "features": [],
+          "found_on_page": "/product?page=27",
+          "cn_match": "/quanganggongchengluntai/21"
+        },
+        {
+          "href": "/Radial-OTR-Tires/TUE402PRO",
+          "name": "TUE402PRO",
+          "is_new": false,
+          "list_image_src": "/uploads/images/20230727/947e952c10c3bbaa83732070623e0a3b.png",
+          "features": [
+            "Aggressive lug design with large blocks at tread centre provides excellent traction and braking on rough road.",
+            "Different compounds to optimize performance in all applications.",
+            "Additional protective sidewalls are shaped to minimize damage from cutting.",
+            "Optimised Retreading Ability because of the robust casing."
+          ],
+          "found_on_page": "/product?page=4",
+          "cn_match": "/quanganggongchengluntai/21"
+        }
+      ]
+    },
+    {
+      "href": "/Radial-OTR-Tires/TUE410",
+      "count": 2,
+      "cards": [
+        {
+          "href": "/Radial-OTR-Tires/TUE410",
+          "name": "TUE410",
+          "is_new": false,
+          "list_image_src": "/uploads/images/20250122/153905db3442b260dce486da537435ec.png",
+          "features": [
+            "Unique tread pattern design equips tire with excellent traction.",
+            "Reinforced carcass design guarantees longer tire service time.",
+            "Reinforced sidewall for improved stability and protection.",
+            "High-tensile specialized wire to guarantee tire safety and service life in harsh working condition.",
+            "Fine-tuned for enhanced stability, traction, footprint, life time and smooth running.",
+            "Wear, Cut and Heat resistant compounds for optimal performance.",
+            "Suitable for Dumper applications."
+          ],
+          "found_on_page": "/product?page=6",
+          "cn_match": "/quanganggongchengluntai/23"
+        },
+        {
+          "href": "/Radial-OTR-Tires/TUE410",
+          "name": "TUE410+",
+          "is_new": false,
+          "list_image_src": "/uploads/images/20250122/e1c7079bc9fd4a756b39eaa2ffbee8ef.png",
+          "features": [
+            "Unique tread pattern design equips tire with excellent traction.",
+            "Reinforced carcass design guarantees longer tire service time.",
+            "Reinforced sidewall for improved stability and protection.",
+            "High-tensile specialized wire to guarantee tire safety and service life in harsh working condition.",
+            "Fine-tuned for enhanced stability, traction, footprint, life time and smooth running.",
+            "Wear, Cut and Heat resistant compounds for optimal performance.",
+            "Suitable for Dumper applications."
+          ],
+          "found_on_page": "/product?page=6",
+          "cn_match": "/quanganggongchengluntai/191"
+        }
+      ]
+    },
+    {
+      "href": "/Radial-OTR-Tires/TUE500",
+      "count": 2,
+      "cards": [
+        {
+          "href": "/Radial-OTR-Tires/TUE500",
+          "name": "TUE500",
+          "is_new": false,
+          "list_image_src": "/uploads/images/20250221/5602b868060c03a4b4d6c9cc132cf34c.png",
+          "features": [
+            "Tread pattern of the tire is equipped with good abrasion resistance, excellent tear resistance and cut resistance.",
+            "Driving under harsh conditions can reduce tire lateral slip and resist cutting and puncturing.",
+            "The tire is with long service life and good traction properties, suitable for unloading trucks."
+          ],
+          "found_on_page": "/product?page=18",
+          "cn_match": ""
+        },
+        {
+          "href": "/Radial-OTR-Tires/TUE500",
+          "name": "TUE500+",
+          "is_new": false,
+          "list_image_src": "/uploads/images/20250221/3221ab5749490682883156fe435d05f9.png",
+          "features": [
+            "The non-directional large tread pattern for excellent traction.",
+            "Reinforced sidewall design increase the protection and anti-puncture capability.",
+            "Tensile-steel cord, provide higher load capacity and better fatigue resistance.",
+            "Better ground impression, optimum ground pressure distribution and low ground compaction to provide longer service time.",
+            "Unique design minimizes temperature build-up and reduce deformation."
+          ],
+          "found_on_page": "/product?page=19",
+          "cn_match": ""
+        }
+      ]
+    },
+    {
+      "href": "/Radial-OTR-Tires/TUL300",
+      "count": 2,
+      "cards": [
+        {
+          "href": "/Radial-OTR-Tires/TUL300",
+          "name": "TUL300",
+          "is_new": false,
+          "list_image_src": "/uploads/images/20230727/927e86e9dba054d033e38d2a62230b4e.png",
+          "features": [
+            "Classic E3/L3 tread pattern.",
+            "Optimum distribution of tread blocks for ride comfort and traction on loose ground.",
+            "Special cut-resistant and low-wear rubber compound.",
+            "Reinforced sidewall with circumferential flank protection for effective protection against damage.",
+            "Reinforced scuff bands for improved sidewall protection.",
+            "Fine tuned for enhanced stability, lifetime, smooth running.",
+            "Suitable for Loader and dumper applications."
+          ],
+          "found_on_page": "/product?page=9",
+          "cn_match": "/quanganggongchengluntai/26"
+        },
+        {
+          "href": "/Radial-OTR-Tires/TUL300",
+          "name": "TUL300+",
+          "is_new": true,
+          "list_image_src": "/uploads/images/20250221/15390faecca04f6b6bb543f6c6e9812b.png",
+          "features": [
+            "Specially designed non-directional tread pattern offers extra gripping power.",
+            "Longer tread life due to the deeper tread depth and unique tread compound.",
+            "New sidewalls are shaped to minimize damage from cutting.",
+            "Optimised Retreading Ability because of the robust casing."
+          ],
+          "found_on_page": "/product?page=9",
+          "cn_match": ""
+        }
+      ]
+    }
+  ]
+}

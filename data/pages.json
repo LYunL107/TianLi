@@ -1,0 +1,503 @@
+[
+  {
+    "lang": "en",
+    "page_key": "home",
+    "path": "/",
+    "title": "Tianlitires",
+    "sections": {
+      "banners": [
+        {
+          "title_line1": "",
+          "title_line2": "",
+          "images": [
+            {
+              "original_url": "https://www.tianli-tyre.com/uploads/images/20231226/e059ad1fedb2a8a1a8c8818728115d25.png",
+              "local_path": "assets/en/uploads/images/20231226/e059ad1fedb2a8a1a8c8818728115d25.png"
+            }
+          ]
+        },
+        {
+          "title_line1": "TIANLI",
+          "title_line2": "TIRES YOU CAN RELY ON !",
+          "images": [
+            {
+              "original_url": "https://www.tianli-tyre.com/uploads/images/20260114/cba63e1141acd1eef9ea15c838b40dbc.jpg",
+              "local_path": "assets/en/uploads/images/20260114/cba63e1141acd1eef9ea15c838b40dbc.jpg"
+            },
+            {
+              "original_url": "https://www.tianli-tyre.com/uploads/images/20260114/cba63e1141acd1eef9ea15c838b40dbc.jpg",
+              "local_path": "assets/en/uploads/images/20260114/cba63e1141acd1eef9ea15c838b40dbc.jpg"
+            }
+          ]
+        },
+        {
+          "title_line1": "TIANLI",
+          "title_line2": "TIRES YOU CAN RELY ON !",
+          "images": [
+            {
+              "original_url": "https://www.tianli-tyre.com/uploads/images/20221110/e5eab0835a5e8e7ffa889d7206531c9c.jpg",
+              "local_path": "assets/en/uploads/images/20221110/e5eab0835a5e8e7ffa889d7206531c9c.jpg"
+            }
+          ]
+        },
+        {
+          "title_line1": "TIANLI",
+          "title_line2": "TIRES YOU CAN RELY ON !",
+          "images": [
+            {
+              "original_url": "https://www.tianli-tyre.com/uploads/images/20260114/f2410f1d80983593e699090e244330f4.jpg",
+              "local_path": "assets/en/uploads/images/20260114/f2410f1d80983593e699090e244330f4.jpg"
+            },
+            {
+              "original_url": "https://www.tianli-tyre.com/uploads/images/20260114/f2410f1d80983593e699090e244330f4.jpg",
+              "local_path": "assets/en/uploads/images/20260114/f2410f1d80983593e699090e244330f4.jpg"
+            }
+          ]
+        },
+        {
+          "title_line1": "TIANLI",
+          "title_line2": "TIRES YOU CAN RELY ON !",
+          "images": [
+            {
+              "original_url": "https://www.tianli-tyre.com/uploads/images/20260114/35097ccb86a34149e66f5dd7a92352ee.jpg",
+              "local_path": "assets/en/uploads/images/20260114/35097ccb86a34149e66f5dd7a92352ee.jpg"
+            },
+            {
+              "original_url": "https://www.tianli-tyre.com/uploads/images/20260114/35097ccb86a34149e66f5dd7a92352ee.jpg",
+              "local_path": "assets/en/uploads/images/20260114/35097ccb86a34149e66f5dd7a92352ee.jpg"
+            }
+          ]
+        },
+        {
+          "title_line1": "TIANLI",
+          "title_line2": "TIRES YOU CAN RELY ON !",
+          "images": [
+            {
+              "original_url": "https://www.tianli-tyre.com/uploads/images/20260114/9b5337ac32172172c3f0413fd0d37165.jpg",
+              "local_path": "assets/en/uploads/images/20260114/9b5337ac32172172c3f0413fd0d37165.jpg"
+            },
+            {
+              "original_url": "https://www.tianli-tyre.com/uploads/images/20260114/9b5337ac32172172c3f0413fd0d37165.jpg",
+              "local_path": "assets/en/uploads/images/20260114/9b5337ac32172172c3f0413fd0d37165.jpg"
+            }
+          ]
+        }
+      ],
+      "slogan": "Focus on OTR tire manufacturing for more than 35 years",
+      "who_we_are_html": "<p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>Professional brand</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">The world&#x27;s leading manufacturer of off the road tyres is both the 1st manufacturer in China for 12 years and one of the TOP 10 manufacturers in the world continuously for 9 years, who is the practitioner of carbon neutral concept.</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>Superior products</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">Covering agricultural, forestry, construction and mining, earthmoving, port and sand service tires.</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>Quality Assurance</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">Compliance with ISO9001 Quality Management System, ISO14001 Environmental Management System, ISO45001 Occupational Health and Safety Management Systems. Meet the legal requirements of ECE&amp; REACH.</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">●</span><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\"><strong>Service guarantee</strong></span><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\"></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\"></span></p><p style=\"text-indent: 2em;\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">The sales service network of TIANLI extends the major provinces and cities across China and more than 100 countries worldwide.</span></p><p style=\"text-indent: 2em;\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">In the meantime, TIANLI provides customization and one-stop tire solutions to our customers.</span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\"></span><br /></p>",
+      "who_we_are_text": "● Professional brand\nThe world's leading manufacturer of off the road tyres is both the 1st manufacturer in China for 12 years and one of the TOP 10 manufacturers in the world continuously for 9 years, who is the practitioner of carbon neutral concept.\n● Superior products\nCovering agricultural, forestry, construction and mining, earthmoving, port and sand service tires.\n● Quality Assurance\nCompliance with ISO9001 Quality Management System, ISO14001 Environmental Management System, ISO45001 Occupational Health and Safety Management Systems. Meet the legal requirements of ECE& REACH.\n●Service guarantee\nThe sales service network of TIANLI extends the major provinces and cities across China and more than 100 countries worldwide.\nIn the meantime, TIANLI provides customization and one-stop tire solutions to our customers."
+    },
+    "content_html": "<p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>Professional brand</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">The world&#x27;s leading manufacturer of off the road tyres is both the 1st manufacturer in China for 12 years and one of the TOP 10 manufacturers in the world continuously for 9 years, who is the practitioner of carbon neutral concept.</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>Superior products</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">Covering agricultural, forestry, construction and mining, earthmoving, port and sand service tires.</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>Quality Assurance</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">Compliance with ISO9001 Quality Management System, ISO14001 Environmental Management System, ISO45001 Occupational Health and Safety Management Systems. Meet the legal requirements of ECE&amp; REACH.</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">●</span><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\"><strong>Service guarantee</strong></span><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\"></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\"></span></p><p style=\"text-indent: 2em;\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">The sales service network of TIANLI extends the major provinces and cities across China and more than 100 countries worldwide.</span></p><p style=\"text-indent: 2em;\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">In the meantime, TIANLI provides customization and one-stop tire solutions to our customers.</span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\"></span><br /></p>",
+    "content_text": "● Professional brand\nThe world's leading manufacturer of off the road tyres is both the 1st manufacturer in China for 12 years and one of the TOP 10 manufacturers in the world continuously for 9 years, who is the practitioner of carbon neutral concept.\n● Superior products\nCovering agricultural, forestry, construction and mining, earthmoving, port and sand service tires.\n● Quality Assurance\nCompliance with ISO9001 Quality Management System, ISO14001 Environmental Management System, ISO45001 Occupational Health and Safety Management Systems. Meet the legal requirements of ECE& REACH.\n●Service guarantee\nThe sales service network of TIANLI extends the major provinces and cities across China and more than 100 countries worldwide.\nIn the meantime, TIANLI provides customization and one-stop tire solutions to our customers.",
+    "seo_title": "Tianlitires",
+    "seo_keywords": "Construction and Mining Tires,Earthmoving Tires,Agricultural Tires,Port Tires,OTR Tires",
+    "seo_description": "TIANLI Tires Cover agricultural, forestry, construction and mining, earthmoving, port and sand service tires, meeting the legal requirements of ECE& REACH. The sales service network of TIANLI extends the major provinces and cities across China and more than 100 countries worldwide. TIANLI provides customization and one-stop tire solutions to our customers.",
+    "source_url": "https://www.tianli-tyre.com/"
+  },
+  {
+    "lang": "en",
+    "page_key": "about",
+    "path": "/about",
+    "title": "About TIANLI",
+    "sections": {
+      "banner": {
+        "original_url": "https://www.tianli-tyre.com/uploads/images/20221104/163b4e20aeb894b5f9b863fd0f8f9238.jpg",
+        "local_path": "assets/en/uploads/images/20221104/163b4e20aeb894b5f9b863fd0f8f9238.jpg"
+      },
+      "intro_html": "",
+      "intro_text": "",
+      "stats": [
+        {
+          "label": "Year of Establishment",
+          "value": "1985",
+          "icon_local_path": "assets/en/resource/images/x-about2.svg"
+        },
+        {
+          "label": "Quantity of Patents",
+          "value": "40+",
+          "icon_local_path": "assets/en/resource/images/x-about3.svg"
+        },
+        {
+          "label": "Quantity of Employees",
+          "value": "1600+",
+          "icon_local_path": "assets/en/resource/images/x-about4.svg"
+        },
+        {
+          "label": "Amount of R&D Investment（Billion）",
+          "value": "28+",
+          "icon_local_path": "assets/en/resource/images/x-about5.svg"
+        },
+        {
+          "label": "Sales Network",
+          "value": "100+",
+          "icon_local_path": "assets/en/resource/images/x-about6.svg"
+        }
+      ],
+      "video": {
+        "poster_local_path": "assets/en/uploads/images/20260114/d503ad34c0eab2965fa028ea316fefe7.jpg",
+        "poster_url": "https://www.tianli-tyre.com/uploads/images/20260114/d503ad34c0eab2965fa028ea316fefe7.jpg",
+        "video_local_path": "assets/en/uploads/files/20260114/37145cd8e3cf231dad82724a86d69f99.mp4",
+        "video_url": "https://www.tianli-tyre.com/uploads/files/20260114/37145cd8e3cf231dad82724a86d69f99.mp4"
+      },
+      "tabs": [
+        {
+          "tab_label": "History",
+          "tab_subtitle": "The History of TIANLI",
+          "image_local_path": "assets/en/uploads/images/20260114/a929bb467bf721560166598a68577b20.png",
+          "image_url": "https://www.tianli-tyre.com/uploads/images/20260114/a929bb467bf721560166598a68577b20.png",
+          "content_html": "<p>Tianli was founded in 1985. The company is the leading producer of application specific tires, for more than 35 years. The tire quality has been recognized globally and is currently distributed in over 100 countries. Our advance technology and state of the art facilities offer an extensive line of application specific tires in agricultural, forestry, construction and mining, earthmoving, port and sand service. We are dedicated to a partnership that will allow our distributors to grow long term, base upon a win-win platform. <br /></p>",
+          "content_text": "Tianli was founded in 1985. The company is the leading producer of application specific tires, for more than 35 years. The tire quality has been recognized globally and is currently distributed in over 100 countries. Our advance technology and state of the art facilities offer an extensive line of application specific tires in agricultural, forestry, construction and mining, earthmoving, port and sand service. We are dedicated to a partnership that will allow our distributors to grow long term, base upon a win-win platform."
+        },
+        {
+          "tab_label": "Target",
+          "tab_subtitle": "The Target of TIANLI",
+          "image_local_path": "assets/en/uploads/images/20260114/d7d161744d2b327f4423da80a69ec61a.png",
+          "image_url": "https://www.tianli-tyre.com/uploads/images/20260114/d7d161744d2b327f4423da80a69ec61a.png",
+          "content_html": "<p>Professional tire solution for agricultural, forestry, construction and mining, earthmoving, port and sand service.<br /><br /></p>",
+          "content_text": "Professional tire solution for agricultural, forestry, construction and mining, earthmoving, port and sand service."
+        },
+        {
+          "tab_label": "Honor",
+          "tab_subtitle": "The Honor of TIANLI",
+          "image_local_path": "assets/en/uploads/images/20250822/dc1edc25f6ec7ce5f7facab8a1e3f4e5.png",
+          "image_url": "https://www.tianli-tyre.com/uploads/images/20250822/dc1edc25f6ec7ce5f7facab8a1e3f4e5.png",
+          "content_html": "<p></p>",
+          "content_text": ""
+        },
+        {
+          "tab_label": "Honor",
+          "tab_subtitle": "",
+          "image_local_path": "assets/en/uploads/images/20260114/78d5062d4ee1082f8e81209126352582.png",
+          "image_url": "https://www.tianli-tyre.com/uploads/images/20260114/78d5062d4ee1082f8e81209126352582.png",
+          "content_html": "<p></p>",
+          "content_text": ""
+        }
+      ],
+      "partner_logos": [
+        {
+          "original_url": "https://www.tianli-tyre.com/resource/images/x-about16.png",
+          "local_path": "assets/en/resource/images/x-about16.png"
+        },
+        {
+          "original_url": "https://www.tianli-tyre.com/resource/images/x-about15.png",
+          "local_path": "assets/en/resource/images/x-about15.png"
+        },
+        {
+          "original_url": "https://www.tianli-tyre.com/resource/images/x-about14.png",
+          "local_path": "assets/en/resource/images/x-about14.png"
+        },
+        {
+          "original_url": "https://www.tianli-tyre.com/resource/images/x-about13.png",
+          "local_path": "assets/en/resource/images/x-about13.png"
+        },
+        {
+          "original_url": "https://www.tianli-tyre.com/resource/images/x-about12.png",
+          "local_path": "assets/en/resource/images/x-about12.png"
+        },
+        {
+          "original_url": "https://www.tianli-tyre.com/resource/images/x-about11.png",
+          "local_path": "assets/en/resource/images/x-about11.png"
+        },
+        {
+          "original_url": "https://www.tianli-tyre.com/resource/images/x-about10.png",
+          "local_path": "assets/en/resource/images/x-about10.png"
+        }
+      ]
+    },
+    "content_html": "",
+    "content_text": "\n\nTianli was founded in 1985. The company is the leading producer of application specific tires, for more than 35 years. The tire quality has been recognized globally and is currently distributed in over 100 countries. Our advance technology and state of the art facilities offer an extensive line of application specific tires in agricultural, forestry, construction and mining, earthmoving, port and sand service. We are dedicated to a partnership that will allow our distributors to grow long term, base upon a win-win platform.\n\nProfessional tire solution for agricultural, forestry, construction and mining, earthmoving, port and sand service.",
+    "seo_title": "About TIANLI",
+    "seo_keywords": "Construction and Mining Tires,Earthmoving Tires,Agricultural Tires,Port Tires,OTR Tires",
+    "seo_description": "TIANLI Tires Cover agricultural, forestry, construction and mining, earthmoving, port and sand service tires, meeting the legal requirements of ECE& REACH. The sales service network of TIANLI extends the major provinces and cities across China and more than 100 countries worldwide. TIANLI provides customization and one-stop tire solutions to our customers.",
+    "source_url": "https://www.tianli-tyre.com/about"
+  },
+  {
+    "lang": "en",
+    "page_key": "contact",
+    "path": "/contact-us",
+    "title": "Contact Us",
+    "sections": {
+      "banner": {
+        "original_url": "https://www.tianli-tyre.com/uploads/images/20260114/524fb1b1ce1673131d952d5c83b6ca0f.jpg",
+        "local_path": "assets/en/uploads/images/20260114/524fb1b1ce1673131d952d5c83b6ca0f.jpg"
+      },
+      "hq_contacts": [
+        {
+          "label": "Tel",
+          "value": "+86-22-23022731"
+        },
+        {
+          "label": "Email",
+          "value": "tianli@zc-rubber.com"
+        },
+        {
+          "label": "Address",
+          "value": "No.347 Hanjiang Road, Lingang Economic Zone, Binhai New District, Tianjin, China"
+        },
+        {
+          "label": "Zip code",
+          "value": "300452"
+        }
+      ],
+      "international_centers": [
+        {
+          "region": "Europe",
+          "content_html": "<p>Company：Zhongce Europe GmbH</p>\n                    <p>Address：Hollerithallee 17 D-30419 Hannover Germany</p>\n                    <p>Office：+49 (69) 247413215</p>\n                    <p><br /></p>\n                    <p>Contact Person：John Ruddy </p>\n                    <p>Position：European OTR Sales Director for the Replacement Tire Market</p>\n                    <p>Mobile Phone：+353 87 0519796</p>\n                    <p>Email：john.ruddy@zc-rubber.com</p>\n                    <p><br /></p>\n                    <p>Contact Person：Mark Turner</p>\n                    <p>Position：European Sales Director for the Replacement Agricultural &amp; Forestry Tire Market</p>\n                    <p>Mobile Phone：+352 621 268568</p>\n                    <p>Email：mark.turner@zc-rubber.com</p>\n                    <p><br /></p>\n                    <p>Contact Person：Marc Debusschere</p>\n                    <p>Position：European Sales Director for OEM Tires &amp; Rubber Tracks</p>\n                    <p>Mobile Phone：+39 327 5571172</p>\n                    <p>Email：marc.debusschere@zc-rubber.com                    </p>",
+          "content_text": "Company：Zhongce Europe GmbH\nAddress：Hollerithallee 17 D-30419 Hannover Germany\nOffice：+49 (69) 247413215\nContact Person：John Ruddy\nPosition：European OTR Sales Director for the Replacement Tire Market\nMobile Phone：+353 87 0519796\nEmail：john.ruddy@zc-rubber.com\nContact Person：Mark Turner\nPosition：European Sales Director for the Replacement Agricultural & Forestry Tire Market\nMobile Phone：+352 621 268568\nEmail：mark.turner@zc-rubber.com\nContact Person：Marc Debusschere\nPosition：European Sales Director for OEM Tires & Rubber Tracks\nMobile Phone：+39 327 5571172\nEmail：marc.debusschere@zc-rubber.com"
+        },
+        {
+          "region": "U.S.A",
+          "content_html": "<p>Company：ZC Rubber America,Inc</p>\n                    <p>Address：663 BREA CANYON ROAD SUITE 7 CA 91789, USA</p>\n                    <p>Tel：909-598-5585 </p>\n                    <p>Fax：909-598-5587</p>\n                    <p>Email：info@zcrubberamerica.com</p>\n                    <p><br /></p>\n                    <p>Contact Person：Chan Phothisane</p>\n                    <p>Position：OTR National Sales Director</p>\n                    <p>Mobile Phone：+346-310-9699</p>\n                    <p>Email：chan@zcrubberamerica.com                    </p>",
+          "content_text": "Company：ZC Rubber America,Inc\nAddress：663 BREA CANYON ROAD SUITE 7 CA 91789, USA\nTel：909-598-5585\nFax：909-598-5587\nEmail：info@zcrubberamerica.com\nContact Person：Chan Phothisane\nPosition：OTR National Sales Director\nMobile Phone：+346-310-9699\nEmail：chan@zcrubberamerica.com"
+        }
+      ]
+    },
+    "content_html": "",
+    "content_text": "Tel: +86-22-23022731\nEmail: tianli@zc-rubber.com\nAddress: No.347 Hanjiang Road, Lingang Economic Zone, Binhai New District, Tianjin, China\nZip code: 300452",
+    "seo_title": "Contact Us",
+    "seo_keywords": "Construction and Mining Tires,Earthmoving Tires,Agricultural Tires,Port Tires,OTR Tires",
+    "seo_description": "TIANLI Tires Cover agricultural, forestry, construction and mining, earthmoving, port and sand service tires, meeting the legal requirements of ECE& REACH. The sales service network of TIANLI extends the major provinces and cities across China and more than 100 countries worldwide. TIANLI provides customization and one-stop tire solutions to our customers.",
+    "source_url": "https://www.tianli-tyre.com/contact-us"
+  },
+  {
+    "lang": "en",
+    "page_key": "privacy_policy",
+    "path": "/privacy-policy",
+    "title": "Privacy Policy",
+    "sections": {},
+    "content_html": "<p style=\"line-height: 2em; text-align: justify; margin-bottom: 10px;\"><span style=\"font-size:19px;font-family:&#x27;Product Sans&#x27;,sans-serif\">Tianli respects the privacy of visitors. We prudently handle your personal information and operate our website in accordance with the following policies.</span></p><p style=\"line-height: 2em; text-align: justify; margin-bottom: 10px;\"><span style=\"font-size:19px;font-family:&#x27;Product Sans&#x27;,sans-serif\">This policy describes the processing of personal information on Tianli website, not applicable to domestic affiliated companies, and overseas affiliated companies.</span></p><p style=\"line-height: 2em; text-align: justify; margin-bottom: 10px;\"><strong><span style=\"font-size:19px;font-family: &#x27;Product Sans&#x27;,sans-serif\">Principles of Using Personal Information</span></strong></p><p style=\"line-height: 2em; text-align: justify; margin-bottom: 10px;\"><span style=\"font-size:19px;font-family:&#x27;Product Sans&#x27;,sans-serif\">The personal information obtained by Tianli through this website should be used to provide our goods, services and related information to our customers, or to improve our goods and services, for internal use only, and not for other purposes.</span></p><p style=\"line-height: 2em; text-align: justify; margin-bottom: 10px;\"><span style=\"font-size:19px;font-family:&#x27;Product Sans&#x27;,sans-serif\">Tianli will not provide personal information to any third party except the following situation:</span></p><p style=\"line-height: 2em; text-align: justify; margin-bottom: 10px;\"><span style=\"font-size:19px;font-family:&#x27;Product Sans&#x27;,sans-serif\">1. When the client agrees.</span></p><p style=\"line-height: 2em; text-align: justify; margin-bottom: 10px;\"><span style=\"font-size:19px;font-family:&#x27;Product Sans&#x27;,sans-serif\">2. When information needs to be provided to a dealer or business partner to meet customer needs.</span></p><p style=\"line-height: 2em; text-align: justify; margin-bottom: 10px;\"><span style=\"font-size:19px;font-family:&#x27;Product Sans&#x27;,sans-serif\">3. When required by law.</span></p><p style=\"line-height: 2em; text-align: justify; margin-bottom: 10px;\"><span style=\"font-size:19px;font-family:&#x27;Product Sans&#x27;,sans-serif\">Tianli takes all reasonable and appropriate security measures to prevent illegal access to personal information, and to ensure the safety of customers&#x27; personal information.</span></p><p style=\"line-height: 2em; text-align: justify; margin-bottom: 10px;\"><strong><span style=\"font-size:19px;font-family: &#x27;Product Sans&#x27;,sans-serif\">Change of Policy</span></strong></p><p style=\"line-height: 2em; text-align: justify; margin-bottom: 10px;\"><span style=\"font-size:19px;font-family:&#x27;Product Sans&#x27;,sans-serif\">Tianli will review and revise the above-mentioned policy of processing personal information according to relevant laws.</span></p>",
+    "content_text": "Tianli respects the privacy of visitors. We prudently handle your personal information and operate our website in accordance with the following policies.\nThis policy describes the processing of personal information on Tianli website, not applicable to domestic affiliated companies, and overseas affiliated companies.\nPrinciples of Using Personal Information\nThe personal information obtained by Tianli through this website should be used to provide our goods, services and related information to our customers, or to improve our goods and services, for internal use only, and not for other purposes.\nTianli will not provide personal information to any third party except the following situation:\n1. When the client agrees.\n2. When information needs to be provided to a dealer or business partner to meet customer needs.\n3. When required by law.\nTianli takes all reasonable and appropriate security measures to prevent illegal access to personal information, and to ensure the safety of customers' personal information.\nChange of Policy\nTianli will review and revise the above-mentioned policy of processing personal information according to relevant laws.",
+    "seo_title": "Privacy Policy",
+    "seo_keywords": "Construction and Mining Tires,Earthmoving Tires,Agricultural Tires,Port Tires,OTR Tires",
+    "seo_description": "TIANLI Tires Cover agricultural, forestry, construction and mining, earthmoving, port and sand service tires, meeting the legal requirements of ECE& REACH. The sales service network of TIANLI extends the major provinces and cities across China and more than 100 countries worldwide. TIANLI provides customization and one-stop tire solutions to our customers.",
+    "source_url": "https://www.tianli-tyre.com/privacy-policy"
+  },
+  {
+    "lang": "cn",
+    "page_key": "home",
+    "path": "/",
+    "title": "中策橡胶",
+    "sections": {
+      "banners": [
+        {
+          "title_line1": "天力轮胎",
+          "title_line2": "专业轮胎 专业销售 专业服务",
+          "images": [
+            {
+              "original_url": "https://cn.tianli-tyre.com/uploads/images/20221116/6b5dae5eda12fe542366814ab86666e3.jpg",
+              "local_path": "assets/cn/uploads/images/20221116/6b5dae5eda12fe542366814ab86666e3.jpg"
+            }
+          ]
+        },
+        {
+          "title_line1": "天力轮胎",
+          "title_line2": "专业轮胎 专业销售 专业服务",
+          "images": [
+            {
+              "original_url": "https://cn.tianli-tyre.com/uploads/images/20221110/e5eab0835a5e8e7ffa889d7206531c9c.jpg",
+              "local_path": "assets/cn/uploads/images/20221110/e5eab0835a5e8e7ffa889d7206531c9c.jpg"
+            }
+          ]
+        },
+        {
+          "title_line1": "天力轮胎",
+          "title_line2": "专业轮胎 专业销售 专业服务",
+          "images": [
+            {
+              "original_url": "https://cn.tianli-tyre.com/uploads/images/20221213/9c148d413858046533fd24a068844293.png",
+              "local_path": "assets/cn/uploads/images/20221213/9c148d413858046533fd24a068844293.png"
+            },
+            {
+              "original_url": "https://cn.tianli-tyre.com/uploads/images/20221213/9c148d413858046533fd24a068844293.png",
+              "local_path": "assets/cn/uploads/images/20221213/9c148d413858046533fd24a068844293.png"
+            }
+          ]
+        },
+        {
+          "title_line1": "天力轮胎",
+          "title_line2": "专业轮胎 专业销售 专业服务",
+          "images": [
+            {
+              "original_url": "https://cn.tianli-tyre.com/uploads/images/20221213/f12f2ccde8d1da279a58fd5ed6443f92.png",
+              "local_path": "assets/cn/uploads/images/20221213/f12f2ccde8d1da279a58fd5ed6443f92.png"
+            },
+            {
+              "original_url": "https://cn.tianli-tyre.com/uploads/images/20221213/f12f2ccde8d1da279a58fd5ed6443f92.png",
+              "local_path": "assets/cn/uploads/images/20221213/f12f2ccde8d1da279a58fd5ed6443f92.png"
+            }
+          ]
+        },
+        {
+          "title_line1": "天力轮胎",
+          "title_line2": "专业轮胎 专业销售 专业服务",
+          "images": [
+            {
+              "original_url": "https://cn.tianli-tyre.com/uploads/images/20221213/cb27a97d79bcac5f2d8fcac80061e173.jpg",
+              "local_path": "assets/cn/uploads/images/20221213/cb27a97d79bcac5f2d8fcac80061e173.jpg"
+            },
+            {
+              "original_url": "https://cn.tianli-tyre.com/uploads/images/20221213/cb27a97d79bcac5f2d8fcac80061e173.jpg",
+              "local_path": "assets/cn/uploads/images/20221213/cb27a97d79bcac5f2d8fcac80061e173.jpg"
+            }
+          ]
+        }
+      ],
+      "slogan": "专注非公路轮胎制造三十余年",
+      "who_we_are_html": "<p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>专业品牌</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">全球领先的非公路轮胎生产商，连续12年稳居国内轮胎企业第一，连续9年全球轮胎排名前十，碳中和理念的践行者。</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>优势产品</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">建筑工程轮胎及矿用轮胎、农业轮胎、港口轮胎、林业轮胎、沙漠轮胎等特种作业轮胎。</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>品质保证</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">公司通过ISO质量管理体系、环境管理体系、职业健康安全管理体系认证，产品满足欧洲ECE标准、REACH法规要求。</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>服务保障</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">销售服务网络遍及全国各大省市及全球100多个国家地区，为用户提供定制化及一站式轮胎解决方案。</span></p>",
+      "who_we_are_text": "● 专业品牌\n全球领先的非公路轮胎生产商，连续12年稳居国内轮胎企业第一，连续9年全球轮胎排名前十，碳中和理念的践行者。\n● 优势产品\n建筑工程轮胎及矿用轮胎、农业轮胎、港口轮胎、林业轮胎、沙漠轮胎等特种作业轮胎。\n● 品质保证\n公司通过ISO质量管理体系、环境管理体系、职业健康安全管理体系认证，产品满足欧洲ECE标准、REACH法规要求。\n● 服务保障\n销售服务网络遍及全国各大省市及全球100多个国家地区，为用户提供定制化及一站式轮胎解决方案。"
+    },
+    "content_html": "<p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>专业品牌</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">全球领先的非公路轮胎生产商，连续12年稳居国内轮胎企业第一，连续9年全球轮胎排名前十，碳中和理念的践行者。</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>优势产品</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">建筑工程轮胎及矿用轮胎、农业轮胎、港口轮胎、林业轮胎、沙漠轮胎等特种作业轮胎。</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>品质保证</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">公司通过ISO质量管理体系、环境管理体系、职业健康安全管理体系认证，产品满足欧洲ECE标准、REACH法规要求。</span></p><p><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">● <strong>服务保障</strong></span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">销售服务网络遍及全国各大省市及全球100多个国家地区，为用户提供定制化及一站式轮胎解决方案。</span></p>",
+    "content_text": "● 专业品牌\n全球领先的非公路轮胎生产商，连续12年稳居国内轮胎企业第一，连续9年全球轮胎排名前十，碳中和理念的践行者。\n● 优势产品\n建筑工程轮胎及矿用轮胎、农业轮胎、港口轮胎、林业轮胎、沙漠轮胎等特种作业轮胎。\n● 品质保证\n公司通过ISO质量管理体系、环境管理体系、职业健康安全管理体系认证，产品满足欧洲ECE标准、REACH法规要求。\n● 服务保障\n销售服务网络遍及全国各大省市及全球100多个国家地区，为用户提供定制化及一站式轮胎解决方案。",
+    "seo_title": "中策橡胶",
+    "seo_keywords": "中策橡胶",
+    "seo_description": "中策橡胶",
+    "source_url": "https://cn.tianli-tyre.com/"
+  },
+  {
+    "lang": "cn",
+    "page_key": "about",
+    "path": "/about",
+    "title": "关于天力",
+    "sections": {
+      "banner": {
+        "original_url": "https://cn.tianli-tyre.com/uploads/images/20221104/163b4e20aeb894b5f9b863fd0f8f9238.jpg",
+        "local_path": "assets/cn/uploads/images/20221104/163b4e20aeb894b5f9b863fd0f8f9238.jpg"
+      },
+      "intro_html": "<p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">天力品牌原隶属于天津国际联合轮胎橡胶股份有限公司，自1985年公司成立以来便专注于生产非公路轮胎产品，其中农业子午线轮胎、林业轮胎、高漂浮轮胎皆为国内首创。品牌诞生三十余年来，天力凭借优质的产品质量，完善的服务保障，极具竞争力的价格，在特种轮胎生产制造领域享有极高的声誉，大巨型特种轮胎产品生产、销售始终名列前茅。</span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">2022</span><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">年，经中策橡胶集团股份有限公司全资子公司—中策橡胶(天津)有限公司与天津国际联合轮胎橡胶股份有限公司成功混改，天力品牌正式归属于中策橡胶(天津)有限公司。</span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">在中策集团的加持下，天力品牌进一步提升了工装水平，丰富了产品规格品种。目前可生产包括建筑工程轮胎及矿用轮胎、农业轮胎、港口轮胎、林业轮胎、沙漠轮胎在内的五大系列特种作业轮胎，覆盖从15英寸至63英寸共计400余种规格、200余种花纹、2000余品种。公司通过ISO质量管理体系、环境管理体系、职业健康安全管理体系认证，产品满足欧洲ECE标准、REACH法规要求。销售服务网络遍及全国各大省市及全球100多个国家地区，为用户提供定制化及一站式轮胎解决方案。</span></p>",
+      "intro_text": "天力品牌原隶属于天津国际联合轮胎橡胶股份有限公司，自1985年公司成立以来便专注于生产非公路轮胎产品，其中农业子午线轮胎、林业轮胎、高漂浮轮胎皆为国内首创。品牌诞生三十余年来，天力凭借优质的产品质量，完善的服务保障，极具竞争力的价格，在特种轮胎生产制造领域享有极高的声誉，大巨型特种轮胎产品生产、销售始终名列前茅。\n2022年，经中策橡胶集团股份有限公司全资子公司—中策橡胶(天津)有限公司与天津国际联合轮胎橡胶股份有限公司成功混改，天力品牌正式归属于中策橡胶(天津)有限公司。\n在中策集团的加持下，天力品牌进一步提升了工装水平，丰富了产品规格品种。目前可生产包括建筑工程轮胎及矿用轮胎、农业轮胎、港口轮胎、林业轮胎、沙漠轮胎在内的五大系列特种作业轮胎，覆盖从15英寸至63英寸共计400余种规格、200余种花纹、2000余品种。公司通过ISO质量管理体系、环境管理体系、职业健康安全管理体系认证，产品满足欧洲ECE标准、REACH法规要求。销售服务网络遍及全国各大省市及全球100多个国家地区，为用户提供定制化及一站式轮胎解决方案。",
+      "stats": [
+        {
+          "label": "成立时间",
+          "value": "1985",
+          "icon_local_path": "assets/cn/resource/images/x-about2.svg"
+        },
+        {
+          "label": "专利数量",
+          "value": "40+",
+          "icon_local_path": "assets/cn/resource/images/x-about3.svg"
+        },
+        {
+          "label": "员工数量",
+          "value": "1600+",
+          "icon_local_path": "assets/cn/resource/images/x-about4.svg"
+        },
+        {
+          "label": "研发投资金额（亿元）",
+          "value": "28+",
+          "icon_local_path": "assets/cn/resource/images/x-about5.svg"
+        },
+        {
+          "label": "销售网络覆盖国家地区",
+          "value": "100+",
+          "icon_local_path": "assets/cn/resource/images/x-about6.svg"
+        }
+      ],
+      "video": {
+        "poster_local_path": "assets/cn/uploads/images/20221026/d654a6b1e05ae0ffeb5ca3f9df46d306.png",
+        "poster_url": "https://cn.tianli-tyre.com/uploads/images/20221026/d654a6b1e05ae0ffeb5ca3f9df46d306.png",
+        "video_local_path": "assets/cn/uploads/files/20240111/3d211074f9a1ba0978302e85aa488643.mp4",
+        "video_url": "https://cn.tianli-tyre.com/uploads/files/20240111/3d211074f9a1ba0978302e85aa488643.mp4"
+      },
+      "tabs": [
+        {
+          "tab_label": "历史",
+          "tab_subtitle": "天力的历史",
+          "image_local_path": "assets/cn/uploads/images/20221028/f6cded4e049302e3d2eae1f9d1cbbd2e.png",
+          "image_url": "https://cn.tianli-tyre.com/uploads/images/20221028/f6cded4e049302e3d2eae1f9d1cbbd2e.png",
+          "content_html": "<p>天力牌巨型工程机械轮胎产品于20世纪80年代参与了国家“八五”攻关项目，荣获国家化学工业部颁发的科技成果鉴定证书，被评为国家级新产品。具有自主知识产权的钢丝带束层农林胎、高漂浮胎、港口胎皆为国内首创。<br />天力品牌问世的三十余年间，凭借齐全的产品系列及规格、丰富的花纹类型、优质的产品质量、完善的服务保障，连续多次荣获天津市科学技术进步奖，连续多年被评为全国用户满意产品、天津市用户满意产品等，成为国内外非公路轮胎生产制造的知名品牌。</p>",
+          "content_text": "天力牌巨型工程机械轮胎产品于20世纪80年代参与了国家“八五”攻关项目，荣获国家化学工业部颁发的科技成果鉴定证书，被评为国家级新产品。具有自主知识产权的钢丝带束层农林胎、高漂浮胎、港口胎皆为国内首创。\n天力品牌问世的三十余年间，凭借齐全的产品系列及规格、丰富的花纹类型、优质的产品质量、完善的服务保障，连续多次荣获天津市科学技术进步奖，连续多年被评为全国用户满意产品、天津市用户满意产品等，成为国内外非公路轮胎生产制造的知名品牌。"
+        },
+        {
+          "tab_label": "目标",
+          "tab_subtitle": "我们的目标",
+          "image_local_path": "assets/cn/resource/images/x-about9.jpg",
+          "image_url": "https://cn.tianli-tyre.com/resource/images/x-about9.jpg",
+          "content_html": "<p>中策天津作为中策集团的重要的生产、研发基地，在中策集团的整体规划下，中策天津计划三年内投资28亿元，实现年产轮胎40万条（15万吨），高端配套材料8.5万吨，销售产值40亿元，争取建成世界前三、亚洲规模最大的非公路轮胎生产工厂。<br />天力依托中策集团的助力将一如既往为用户提供专业非公路轮胎产品及服务，做非公路轮胎资深专家。</p>",
+          "content_text": "中策天津作为中策集团的重要的生产、研发基地，在中策集团的整体规划下，中策天津计划三年内投资28亿元，实现年产轮胎40万条（15万吨），高端配套材料8.5万吨，销售产值40亿元，争取建成世界前三、亚洲规模最大的非公路轮胎生产工厂。\n天力依托中策集团的助力将一如既往为用户提供专业非公路轮胎产品及服务，做非公路轮胎资深专家。"
+        }
+      ],
+      "partner_logos": [
+        {
+          "original_url": "https://cn.tianli-tyre.com/resource/images/x-about16.png",
+          "local_path": "assets/cn/resource/images/x-about16.png"
+        },
+        {
+          "original_url": "https://cn.tianli-tyre.com/resource/images/x-about15.png",
+          "local_path": "assets/cn/resource/images/x-about15.png"
+        },
+        {
+          "original_url": "https://cn.tianli-tyre.com/resource/images/x-about14.png",
+          "local_path": "assets/cn/resource/images/x-about14.png"
+        },
+        {
+          "original_url": "https://cn.tianli-tyre.com/resource/images/x-about13.png",
+          "local_path": "assets/cn/resource/images/x-about13.png"
+        },
+        {
+          "original_url": "https://cn.tianli-tyre.com/resource/images/x-about12.png",
+          "local_path": "assets/cn/resource/images/x-about12.png"
+        },
+        {
+          "original_url": "https://cn.tianli-tyre.com/resource/images/x-about11.png",
+          "local_path": "assets/cn/resource/images/x-about11.png"
+        },
+        {
+          "original_url": "https://cn.tianli-tyre.com/resource/images/x-about10.png",
+          "local_path": "assets/cn/resource/images/x-about10.png"
+        }
+      ]
+    },
+    "content_html": "<p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">天力品牌原隶属于天津国际联合轮胎橡胶股份有限公司，自1985年公司成立以来便专注于生产非公路轮胎产品，其中农业子午线轮胎、林业轮胎、高漂浮轮胎皆为国内首创。品牌诞生三十余年来，天力凭借优质的产品质量，完善的服务保障，极具竞争力的价格，在特种轮胎生产制造领域享有极高的声誉，大巨型特种轮胎产品生产、销售始终名列前茅。</span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">2022</span><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">年，经中策橡胶集团股份有限公司全资子公司—中策橡胶(天津)有限公司与天津国际联合轮胎橡胶股份有限公司成功混改，天力品牌正式归属于中策橡胶(天津)有限公司。</span></p><p style=\"text-indent:37px\"><span style=\"font-size:19px;font-family:&#x27;思源黑体 CN Normal&#x27;,sans-serif\">在中策集团的加持下，天力品牌进一步提升了工装水平，丰富了产品规格品种。目前可生产包括建筑工程轮胎及矿用轮胎、农业轮胎、港口轮胎、林业轮胎、沙漠轮胎在内的五大系列特种作业轮胎，覆盖从15英寸至63英寸共计400余种规格、200余种花纹、2000余品种。公司通过ISO质量管理体系、环境管理体系、职业健康安全管理体系认证，产品满足欧洲ECE标准、REACH法规要求。销售服务网络遍及全国各大省市及全球100多个国家地区，为用户提供定制化及一站式轮胎解决方案。</span></p>",
+    "content_text": "天力品牌原隶属于天津国际联合轮胎橡胶股份有限公司，自1985年公司成立以来便专注于生产非公路轮胎产品，其中农业子午线轮胎、林业轮胎、高漂浮轮胎皆为国内首创。品牌诞生三十余年来，天力凭借优质的产品质量，完善的服务保障，极具竞争力的价格，在特种轮胎生产制造领域享有极高的声誉，大巨型特种轮胎产品生产、销售始终名列前茅。\n2022年，经中策橡胶集团股份有限公司全资子公司—中策橡胶(天津)有限公司与天津国际联合轮胎橡胶股份有限公司成功混改，天力品牌正式归属于中策橡胶(天津)有限公司。\n在中策集团的加持下，天力品牌进一步提升了工装水平，丰富了产品规格品种。目前可生产包括建筑工程轮胎及矿用轮胎、农业轮胎、港口轮胎、林业轮胎、沙漠轮胎在内的五大系列特种作业轮胎，覆盖从15英寸至63英寸共计400余种规格、200余种花纹、2000余品种。公司通过ISO质量管理体系、环境管理体系、职业健康安全管理体系认证，产品满足欧洲ECE标准、REACH法规要求。销售服务网络遍及全国各大省市及全球100多个国家地区，为用户提供定制化及一站式轮胎解决方案。\n\n天力牌巨型工程机械轮胎产品于20世纪80年代参与了国家“八五”攻关项目，荣获国家化学工业部颁发的科技成果鉴定证书，被评为国家级新产品。具有自主知识产权的钢丝带束层农林胎、高漂浮胎、港口胎皆为国内首创。\n天力品牌问世的三十余年间，凭借齐全的产品系列及规格、丰富的花纹类型、优质的产品质量、完善的服务保障，连续多次荣获天津市科学技术进步奖，连续多年被评为全国用户满意产品、天津市用户满意产品等，成为国内外非公路轮胎生产制造的知名品牌。\n\n中策天津作为中策集团的重要的生产、研发基地，在中策集团的整体规划下，中策天津计划三年内投资28亿元，实现年产轮胎40万条（15万吨），高端配套材料8.5万吨，销售产值40亿元，争取建成世界前三、亚洲规模最大的非公路轮胎生产工厂。\n天力依托中策集团的助力将一如既往为用户提供专业非公路轮胎产品及服务，做非公路轮胎资深专家。",
+    "seo_title": "关于天力",
+    "seo_keywords": "中策橡胶",
+    "seo_description": "中策橡胶",
+    "source_url": "https://cn.tianli-tyre.com/about"
+  },
+  {
+    "lang": "cn",
+    "page_key": "contact",
+    "path": "/contact-us",
+    "title": "联系天力",
+    "sections": {
+      "banner": {
+        "original_url": "https://cn.tianli-tyre.com/uploads/images/20221229/1ced67b8e613469d9fc03fe0566aa799.png",
+        "local_path": "assets/cn/uploads/images/20221229/1ced67b8e613469d9fc03fe0566aa799.png"
+      },
+      "hq_contacts": [
+        {
+          "label": "电话",
+          "value": "022-23252175"
+        },
+        {
+          "label": "电子邮箱",
+          "value": "tianli@zc-rubber.com"
+        },
+        {
+          "label": "地址",
+          "value": "中国 天津市 滨海新区临港经济区汉江道347号"
+        }
+      ],
+      "international_centers": []
+    },
+    "content_html": "",
+    "content_text": "电话: 022-23252175\n电子邮箱: tianli@zc-rubber.com\n地址: 中国 天津市 滨海新区临港经济区汉江道347号",
+    "seo_title": "联系天力",
+    "seo_keywords": "中策橡胶",
+    "seo_description": "中策橡胶",
+    "source_url": "https://cn.tianli-tyre.com/contact-us"
+  },
+  {
+    "lang": "cn",
+    "page_key": "privacy_policy",
+    "path": "/privacy-policy",
+    "title": "隐私政策",
+    "sections": {},
+    "content_html": "<p style=\"text-align: justify; margin-bottom: 10px; line-height: 2em;\"><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">天力尊重访客的隐私。我们谨慎处理您的个人信息，并根据以下政策运营我们的网站。</span></p><p style=\"text-align: justify; margin-bottom: 10px; line-height: 2em;\"><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">本政策描述了天力网站个人信息的处理方式，不适用于国内关联公司、海外关联公司。</span></p><p style=\"text-align: justify; margin-bottom: 10px; line-height: 2em;\"><strong><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">个人信息使用原则</span></strong></p><p style=\"text-align: justify; margin-bottom: 10px; line-height: 2em;\"><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">天力通过本网站获取的客户个人信息，用于向客户提供我们的商品、服务和相关信息，或改进我们的商品和服务，仅供内部使用，不用于其他目的。</span></p><p style=\"text-align: justify; margin-bottom: 10px; line-height: 2em;\"><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">除下述情况外，天力不会向任何第三方提供客户个人信息。</span></p><p style=\"text-align: justify; margin-bottom: 10px; line-height: 2em;\"><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">1. </span><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">当客户同意时。</span></p><p style=\"text-align: justify; margin-bottom: 10px; line-height: 2em;\"><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">2. </span><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">为实现客户需求，而需要向经销商或业务合作伙伴提供信息时。</span></p><p style=\"text-align: justify; margin-bottom: 10px; line-height: 2em;\"><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">3. </span><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">当法律要求时。</span></p><p style=\"text-align: justify; margin-bottom: 10px; line-height: 2em;\"><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">天力采取一切合理、适当的安全措施，防止非法获取个人信息，确保客户的个人信息安全。</span></p><p style=\"text-align: justify; margin-bottom: 10px; line-height: 2em;\"><strong><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">政策变更</span></strong></p><p style=\"text-align: justify; margin-bottom: 10px; line-height: 2em;\"><span style=\"font-size:19px;font-family:&#x27;OPPOSans R&#x27;,serif\">天力将根据相关法律，对上述客户个人信息处理政策进行审查和修改。</span></p>",
+    "content_text": "天力尊重访客的隐私。我们谨慎处理您的个人信息，并根据以下政策运营我们的网站。\n本政策描述了天力网站个人信息的处理方式，不适用于国内关联公司、海外关联公司。\n个人信息使用原则\n天力通过本网站获取的客户个人信息，用于向客户提供我们的商品、服务和相关信息，或改进我们的商品和服务，仅供内部使用，不用于其他目的。\n除下述情况外，天力不会向任何第三方提供客户个人信息。\n1. 当客户同意时。\n2. 为实现客户需求，而需要向经销商或业务合作伙伴提供信息时。\n3. 当法律要求时。\n天力采取一切合理、适当的安全措施，防止非法获取个人信息，确保客户的个人信息安全。\n政策变更\n天力将根据相关法律，对上述客户个人信息处理政策进行审查和修改。",
+    "seo_title": "隐私政策",
+    "seo_keywords": "中策橡胶",
+    "seo_description": "中策橡胶",
+    "source_url": "https://cn.tianli-tyre.com/privacy-policy"
+  }
+]
